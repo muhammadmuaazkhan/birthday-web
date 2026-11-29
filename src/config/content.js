@@ -7,7 +7,7 @@
  */
 export const CONTENT = {
   /** Their name. Used in the hero, letter and title. */
-  recipient: 'My Love Mano',
+  recipient: 'My Love Momin',
 
   /** How you sign the letter. */
   sender: 'M.F.K',
