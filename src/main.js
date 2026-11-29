@@ -3,7 +3,7 @@ import './styles/main.css';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
-//heeloo
+
 import { CONTENT } from './config/content.js';
 import { SmoothScroll } from './core/SmoothScroll.js';
 import { Preloader } from './core/Preloader.js';
